@@ -1,0 +1,32 @@
+package Javaclass;
+
+class Employe{
+	
+	void fresher() {
+	System.out.println("smart work");
+}
+	
+	void DEP() {
+		System.out.println("");
+	}
+
+
+
+
+
+
+
+	
+		
+}
+
+
+
+public class company {
+	
+	public static void main(String[]args) {
+		Employe e=new Employe();
+	}
+}
+
+

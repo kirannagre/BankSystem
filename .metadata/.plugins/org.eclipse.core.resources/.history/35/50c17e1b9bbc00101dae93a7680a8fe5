@@ -1,0 +1,24 @@
+package Javaclass;
+import java.util.Scanner;
+
+public class Practicecorejva{
+	public static void main(String[]args) {
+		
+		
+		        Scanner sc = new Scanner(System.in);
+		        System.out.print("Enter a number: ");
+		        int age = sc.nextInt();
+		        
+                 if(age>18) {
+                 System.out.println("vote are valid");
+                 }
+                 else {
+                	 System.out.println("vote are not valid");
+            
+                 }
+                 
+                 
+		        
+		    }
+		}
+     

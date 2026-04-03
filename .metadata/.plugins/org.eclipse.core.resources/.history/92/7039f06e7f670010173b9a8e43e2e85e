@@ -1,0 +1,26 @@
+package Javaclass;
+
+string companydetails(string name, string number) {
+	return "Employe name:"+name+" Employe number:" +number";
+	
+		
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+public class company {
+
+}

@@ -1,0 +1,21 @@
+package Collection_Framework;
+
+import java.util.TreeSet;
+
+public class TreeSetEx {
+
+	public static void main(String[] args) {
+		
+		TreeSet t=new TreeSet();
+		
+		t.add(82);
+		t.add(55);
+		t.add(75);
+		t.add(84);
+		t.add(55);
+		t.add(72);
+		System.out.println(t);
+		
+	}
+	
+}

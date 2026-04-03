@@ -1,0 +1,11 @@
+package MYJAVA;
+
+public class Operator {
+
+	  public static void main(String[]args) {
+		  
+		boolean isMarreid = true;  
+		  System.out.println(!isMarreid);
+	  }
+	  
+}

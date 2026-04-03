@@ -1,0 +1,10 @@
+package myclass;
+
+public class StringMethod {
+     public static void main(String[]args) {
+    	 
+    	 String name="jay bhgvan jay gopinath";
+//    	 System.out.println(name.length());
+    	 System.out.println(name.toUpperCase());
+     }
+}

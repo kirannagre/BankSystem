@@ -1,0 +1,26 @@
+Collection Framework:It is a a collection of classes and interface.
+
+Types of interface in collection framework(methods collection 
+store by classes and interface in java collection framework ).
+[add,size,sort,search,remove, append,extend,clear(empty) ]
+
+
+Note :Every interface have its own class collection:
+1)List
+2)Set
+3)Map->Most import topic [google->google map ,microsoft 
+         (mapping)->Collection will be stored in vallue pair,
+         
+         "Mahashtra"->Key
+         ["Nagpur","Amravati","Pune","Nashil","Mumbai"]->pair
+4)Queue(interface)->(2022) ->not used now         
+         
+note:In java interface but cannot be define means interface doesn't
+have its own implementation.So we can use its specific classes to 
+perform that interface methods.
+
+
+List:
+1)Stack(clas)
+
+

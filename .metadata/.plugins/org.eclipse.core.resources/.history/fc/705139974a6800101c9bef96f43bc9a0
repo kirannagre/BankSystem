@@ -1,0 +1,37 @@
+package Javaclass;
+
+
+class Fromgenerat{
+	 private String Fullname;
+	 private int age;
+	 private String gender;
+	 private String ADD;
+	 
+	
+	
+}
+
+
+
+public void setreportdetails(String x,int y,String z,String add){
+	
+	Fullname=x;
+	age=y;
+	gender=z;
+	ADD=add
+	
+}
+{
+
+
+
+
+
+public class adharcard {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

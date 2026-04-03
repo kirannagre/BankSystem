@@ -1,0 +1,14 @@
+package MYJAVA;
+
+public class conditionExample {
+      public static void main(String[]args) {
+	
+	if(true) 
+	{
+		System.out.println("hii");
+	}
+	 System.out.println("ok");
+}
+
+}
+}

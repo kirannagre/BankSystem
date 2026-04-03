@@ -1,0 +1,29 @@
+package Javaclass;
+/*
+  In java to perform file handling we use java.io package which is mainly used to pass information into
+  file and retreive information from file.
+  
+  In  java all data store in java.io is in stream.
+ 
+  1)Stream:It is a byte code format of data which is used to read data in byte code format.
+  2)FileInputStream:It is used to read data of file using Input stream methods.
+  3)FileOutStream:In this we send or write data in file (in this we use Byte)
+   
+ */
+
+
+//A code to read data of file.
+
+// Loop 0 ->(!=-1)
+
+
+import java.io.*;
+
+public class FileHandlingExample {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+        FileInputStream fin =new FileInputStream("E:\\")
+	}
+
+}

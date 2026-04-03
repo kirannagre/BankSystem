@@ -1,0 +1,16 @@
+package myclass;
+
+public class Demo {
+
+	public static void main(String[]args) {
+	
+	System.out.println("Hello good night...");
+	System.out.println(" I MISS YOU...");
+	System.out.println("I HUG YOU...");
+	System.out.println("I KISS YOU...");
+	System.out.println("I LOVE YOU...");
+	System.out.println("I LOVE YOU TOO...");
+
+}
+	
+}

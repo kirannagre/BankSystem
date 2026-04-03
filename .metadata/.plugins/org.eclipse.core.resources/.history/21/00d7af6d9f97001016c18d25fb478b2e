@@ -1,0 +1,11 @@
+package Javaclass;
+
+public class Stringexample {
+
+	public static void main(String[] args) {
+		String a="kirAnvishwanathnagreKK";
+		System.out.println(a.codePointAt(20));
+	}
+}
+
+	

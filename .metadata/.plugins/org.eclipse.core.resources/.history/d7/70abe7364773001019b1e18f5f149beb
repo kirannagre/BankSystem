@@ -1,0 +1,36 @@
+package Collection_Framework;
+
+/*
+  List :It is a collection framework interface which can handle collection 
+  with duplicate entities also and different entities.
+  
+  It can be handled and used by Arraylist and LinkedList in java generally 
+ 
+ Note :It works on vector and  stack order instead of other properties.
+ 
+Means Arraylist also start indexing from 0 to n-1 like original array. 
+ */
+import java.util.List;
+import java.util.ArrayList;
+public class Collection_Framework {
+   public static void main(String [] args) {
+	  List <Integer> l1=new ArrayList<Integer>();//products (quantity)->class Integer
+	  List <String> l2=new ArrayList<String>();//products(name ,desciption)->Strng class
+	  List <Float> l3=new ArrayList<Float>();//products(price)
+	  List <Boolean> l4=new ArrayList<Boolean>();//product is available or not.
+	  
+	  
+	  //adding elements in list 
+	  
+   }
+}
+
+
+
+
+
+
+
+
+
+

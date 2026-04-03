@@ -1,0 +1,11 @@
+package MYJAVA;
+
+public class Operator {
+
+	  public static void main(String[]args) {
+		  
+		  int a=20, b=25;
+		  System.out.print(a==b);
+	  }
+	  
+}

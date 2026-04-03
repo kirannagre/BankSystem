@@ -1,0 +1,13 @@
+package MYJAVA;
+
+public class conditionExample {
+      public static void main(String[]args) {
+	
+	if(false) 
+	{
+		System.out.println("comdition is true");
+	}
+	 System.out.println("condition is false");
+}
+
+}

@@ -1,0 +1,17 @@
+package Javaclass;
+//import java.util.*;
+
+public class Practicecorejva {
+	public static void main(String[]args) {
+		
+		
+		        int num = 25;
+
+		        // Convert to binary
+		        String OCTDECIMAL = Integer.toString(num);
+
+		        // Print result
+		        System.out.println("Decimal = " + num);
+		        System.out.println("HEXADECIMAL = " + OCTDECIMAL);
+		    }
+		}

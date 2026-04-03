@@ -1,0 +1,18 @@
+package Javaclass;
+//import java.util.*;
+
+public class Practicecorejva {
+	public static void main(String[]args) {
+		
+		
+		        String binary = "1001";
+
+		        // Convert to binary
+		        int decimal = Integer.parseInt(binary, 2);
+
+		        // Print result
+		        
+		        System.out.println("Binary = " + 2 );
+		        System.out.println("Decimal = " + decimal);
+		    }
+		}

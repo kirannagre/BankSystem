@@ -1,0 +1,20 @@
+package myclass;
+import java.util.Scanner;
+public class Demo {
+	Scanner sc = new Scanner(System.in);
+	sc.next();
+	public static void main(String[]args) {
+	int age= 25;
+	int roll=20;
+	double student_marks =82.80; 
+	String name="kiran";
+	
+	System.out.println("age          :"+age);
+	System.out.println("roll         :"+roll);
+	System.out.println("student_marks:"+student_marks);
+	System.out.println("name         :"+name);
+	}
+	
+}
+
+ 

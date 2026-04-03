@@ -1,0 +1,10 @@
+package MYJAVA;
+
+public class Student {
+     
+	int id;
+	String name;
+	int age;
+	
+	public static String(int =id)
+}

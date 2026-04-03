@@ -1,0 +1,20 @@
+package MYJAVA;
+
+import java.util.Scanner;
+
+public class Operator {
+
+	  public static void main(String[]args) {
+		  double balaence= 25.000;
+		double deposite;
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the Deposite amount..");
+		deposite=sc.nextDouble();
+		
+		balaence+=deposite;
+		System.err.println("After the Balence:"+balaence);
+		
+	  }
+	  
+	  
+}

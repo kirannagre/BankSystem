@@ -1,0 +1,15 @@
+package Collection_Framework;
+
+/*
+ Map is not a normal collection framework  because 
+ it not store only single data . It store data 
+ in key-value pair format.
+ 
+ Class HashMap<K,V>
+ */
+
+public class MapExample {
+  public static void main(String [] args) {
+	  Map<>
+  }
+}

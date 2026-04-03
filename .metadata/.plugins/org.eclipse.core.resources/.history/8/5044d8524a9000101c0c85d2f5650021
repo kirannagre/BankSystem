@@ -1,0 +1,15 @@
+package myclass;
+
+public class Demo {
+	
+
+	public static void main(String[]args) {
+	int age= 25,roll=20;
+	String name="kiran";
+	System.out.println(age+ "  " +roll+ "  "+name);
+//	System.out.println(name);
+	}
+	
+}
+
+ 

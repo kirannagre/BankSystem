@@ -1,0 +1,15 @@
+package Collection_Framework;
+
+public class LinkedHashSet {
+public static void main(String[] args) {
+	LinkedHashSet link=new LinkedHashSet();
+
+	java.util.LinkedHashSet<E>
+	
+	
+	
+	
+	
+	
+}
+}

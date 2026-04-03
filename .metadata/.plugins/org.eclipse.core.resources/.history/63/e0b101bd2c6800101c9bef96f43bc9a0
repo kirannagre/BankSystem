@@ -1,0 +1,18 @@
+package Javaclass;
+
+class BUSmodule{
+	void work() {
+	System.out.println("Bus module is working top");
+}
+
+
+
+
+
+public class Bus {
+	
+
+     public static void main(String []args) {
+    	 BUSmodule  B= new BUSmodule();
+     }
+}

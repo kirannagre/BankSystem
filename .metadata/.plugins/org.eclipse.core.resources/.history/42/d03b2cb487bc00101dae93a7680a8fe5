@@ -1,0 +1,25 @@
+package Javaclass;
+import java.util.Scanner *;
+
+public class Practicecorejva {
+	public static void main(String[]args) {
+		Scanner scanner= new Scanner(System.in);
+        System.out.println("enter your name:");
+              String name= scanner.nextLine();
+		
+		System.out.println("enter your age:");
+		int age= scanner.nextInt();
+		
+		System.out.println("enter your height");
+		 double height =scanner.nextDouble();
+		 
+		 String message = String.format("Hello %s! You are %d years old and %.2f meters tall.%n", name, age, height);
+		 System.out.print(message);
+
+		
+		scanner.close();
+	}
+	}
+
+ 
+		

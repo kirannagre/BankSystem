@@ -1,0 +1,18 @@
+package myclass;
+
+public class Demo {
+	
+
+	public static void main(String[]args) {
+	int age= 25;
+	int roll=20;
+	double student_marks ="82.80"; 
+	String name="kiran";
+	
+	System.out.println(age);
+//	System.out.println(name);
+	}
+	
+}
+
+ 

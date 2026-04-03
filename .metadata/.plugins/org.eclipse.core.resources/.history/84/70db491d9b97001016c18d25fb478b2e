@@ -1,0 +1,9 @@
+package Javaclass;
+
+public class Stringexample {
+
+	String kk="kiran";
+	String k1=new String("kiran");
+	StringBuffer sf=new StringBuffer("kiran");
+	StringBuilder 
+}

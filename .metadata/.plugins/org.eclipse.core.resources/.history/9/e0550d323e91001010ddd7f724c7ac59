@@ -1,0 +1,22 @@
+package MYJAVA;
+
+   public class loopingEX {
+
+	public static void main(String[]args) {
+		
+		int a=20;
+		do
+		{
+			try {
+			System.out.print("Adinath","kiran" ,"hariom");
+			}catch(Exception e) {
+			}
+				System.out.println("ok");
+			
+		}while(a<20);
+		
+	}
+	
+		
+}
+   }

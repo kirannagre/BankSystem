@@ -1,0 +1,30 @@
+package Javaclass;
+import java.util.*;
+
+/* 
+ control statement: it is used to print a statement according specific condition or choice.
+ 1) if statement (it print only true statement)
+ 2) else statement(it print only false statement)
+ 3) else if/ladder if else (it work on multiple condition)
+ above statement works on conditions.
+ 
+ switch : when we select single statement from given multiple statement.
+ in this user get opportunity to choose which statement user want to print.
+ 
+ 
+ 
+ */
+
+public class control_statement {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		for (int i = 1; i <= 2; i++) {
+			  for (int j = 1; j <= 3; j++) {
+			    System.out.print(i + " ," + j + " ");
+			  }
+			}
+
+	}
+
+}

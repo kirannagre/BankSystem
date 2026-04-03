@@ -1,0 +1,22 @@
+package Javaclass;
+import java.util.Scanner;
+class FullThrotle{
+	void throtle()
+	{
+		System.out.println("Car is going as fast as it can");
+	}
+}
+
+class Speed{
+	
+}
+
+
+public class Car {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,20 @@
+package myclass;
+
+public class Demo {
+	
+
+	public static void main(String[]args) {
+	int age= 25;
+	int roll=20;
+	double student_marks =82.80; 
+	String name="kiran";
+	
+	System.out.println("age          :"+age);
+	System.err.println("roll         :"+roll);
+	System.err.println("student_marks:"+student_marks);
+	System.err.println("name         :"+name);
+	}
+	
+}
+
+ 

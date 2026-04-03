@@ -1,0 +1,71 @@
+package Javaclass;
+
+
+
+
+public class TransporseMatrix {
+
+	public static void main(String[]args) {
+		int [][] original= {
+				{1, 2, 3},
+				{4, 5, 6}
+		};
+		int row= original.length;
+		int col= original[0].length;
+		
+		System.out.println("original matrix:");
+		for(int i=0; i< row ;i++) {
+		for(int j=0; j <col;j++) {
+			System.out.print(original[i][j]+"  ");
+		}
+		System.out.println();
+		
+		
+	}
+		int [][]trnsform= new int[col][row];
+		for(int i=0; i<col;i++);
+		for(int j=0; j<row;j++);
+		transform= originalnew
+		
+		
+		
+}
+public class MatrixTranspose {
+    public static void main(String[] args) {
+        // Step 1: Original Matrix
+        int[][] original = {
+            {1, 2, 3},
+            {4, 5, 6}
+        };
+
+        int rows = original.length;
+        int cols = original[0].length;
+
+        // Print Original Matrix
+        System.out.println("Original Matrix:");
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                System.out.print(original[i][j] +" ");
+            }
+            System.out.println();
+        }
+
+        // Step 2: Transpose the Matrix
+        int[][] transpose = new int[cols][rows]; // Note the flipped dimensions
+
+        for (int i = 0; i < cols; i++) {
+            for (int j = 0; j < rows; j++) {
+                transpose[i][j] = original[j][i];
+            }
+        }
+
+        // Step 3: Print Transposed Matrix
+        System.out.println("\nTransposed Matrix:");
+        for (int i = 0; i < cols; i++) {
+            for (int j = 0; j < rows; j++) {
+                System.out.print(transpose[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}

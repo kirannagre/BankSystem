@@ -1,0 +1,12 @@
+package myclass;
+
+public class Demo {
+
+	public static void main(String[]args) {
+	int age= 25;
+	String name="kiran";
+	System.out.println(age);
+	System.out.println(name);
+	}
+	
+}

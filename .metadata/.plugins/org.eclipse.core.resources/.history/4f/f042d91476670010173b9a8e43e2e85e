@@ -1,0 +1,25 @@
+package Javaclass;
+import java.util.Scanner;
+
+
+class CarFeatures{
+	void throtle()
+	{
+		System.out.println("Car is moving with top speed");
+	}
+	
+	void maxspeed(int speed)
+	{
+          System.out.println("Max speed is "+speed);		
+	}
+}
+
+
+public class Car {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

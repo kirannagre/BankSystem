@@ -1,0 +1,25 @@
+package Javaclass;
+
+public class SlectionSort {
+	
+	public static void main(String [] args)
+	{
+       
+		int arr[]= {23,67,45,89,12};
+		int temp=0;int i,j;
+		for(int i=0;i<arr.length-1;i++)
+		{
+for(int j=i+1;j<arr.length;j++) {
+				if(arr[i]>arr[j]) {
+					temp=arr[j];
+					arr[j]=arr[i];
+					arr[i]=temp;
+
+				}
+
+			}
+		}
+		
+	}
+
+}

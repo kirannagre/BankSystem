@@ -1,0 +1,21 @@
+package Collection_Framework;
+
+import java.util.TreeSet;
+
+public class TreeSetEx {
+
+	public static void main(String[] args) {
+		
+		TreeSet t=new TreeSet();
+		
+		t.add("kiran");
+		t.add("karan");
+		t.add("kisan");
+		t.add("krishna");
+		t.add("kalu");
+		t.add("kalyug");
+		System.out.println(t);
+		
+	}
+	
+}

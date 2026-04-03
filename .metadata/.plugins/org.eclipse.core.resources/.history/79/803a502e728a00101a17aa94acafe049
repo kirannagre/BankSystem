@@ -1,0 +1,9 @@
+package myclass;
+
+public class variablepracticale {
+	public static void main(String[]args) {
+		int age=20;
+		String Name="Kiran";
+  System.out.println("age ,Name");
+}
+}

@@ -1,0 +1,28 @@
+package Collection_Framework;
+import java.util.LinkedList;
+
+public class LinkedListExample {
+
+	
+	public static void main(String[] args) {
+	
+     LinkedList<Object> list =new LinkedList<Object>();
+	 
+     list.add(25);
+     list.add("kiran");
+     list.add(20);
+     list.add(null);
+     list.add(null);
+     
+     LinkedList <Object>list1 =new LinkedList<Object>();
+     list1.add(20);
+     list1.add("KARAN");
+     list1.add(25);
+     list1.add(null);
+     list1.add(null);
+     list.addAll( list1);
+     System.out.println(list.set(2,100));
+     System.out.println(list);
+	}
+
+}

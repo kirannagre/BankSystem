@@ -1,0 +1,17 @@
+package Javaclass;
+
+class FullThrotle{
+	void throtle()
+	{
+		System.out.println("Car is going as fast as it can");
+	}
+}
+
+public class Car {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

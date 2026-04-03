@@ -1,0 +1,16 @@
+package Javaclass;
+
+public class Stringexample {
+
+	String kk="kiran";
+	String k1=new String("kiran");
+	StringBuffer sf=new StringBuffer("kiran");
+	StringBuilder sb=new StringBuilder("king");
+	char c[]=new char[5]
+	c[0]='a';
+	c[1]='b';
+	c[2]='p';
+	
+	String ss=new String(c);
+}
+}

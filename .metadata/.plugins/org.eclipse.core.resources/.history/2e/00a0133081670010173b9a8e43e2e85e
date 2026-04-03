@@ -1,0 +1,44 @@
+package Javaclass;
+
+class Empolye{
+	
+	void fheresher() {
+	System.out.println("smart work");
+}
+
+
+
+
+
+
+
+//type 4
+String companydetails(string name, string number) {
+	return "Employe name:"+name+" Employe number:" +number";
+	
+		
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+public class company {
+	
+	public static void main(String[]args) {
+		Empolye e=new Empolye();
+	}
+}
+
+}

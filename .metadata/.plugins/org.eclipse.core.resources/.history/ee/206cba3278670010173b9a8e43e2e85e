@@ -1,0 +1,65 @@
+package Javaclass;
+import java.util.Scanner;
+/*
+Method: When we define a function inside a class is called method.
+ 
+ class:It is a prototype blueprint of given data which is used to store data member and behavior(functionality)
+ It is declared by using class keyword in object oriented programming language.
+ 
+ Object :It is used to show information of given class member which we call inside a main class which we create 
+ using Java file.
+ */
+
+class CarFeatures{//class 
+	
+	//method
+	void throtle()//a method with no return value and no parameter
+	{
+		System.out.println("Car is moving with top speed");
+	}
+	
+	void maxspeed(int speed)
+	{
+          System.out.println("Max speed is "+speed);		
+	}
+
+	
+	//A method with parameter and no return value(void ).
+	void features(String A,String G,String B) {
+		System.out.println("Driving Car using "+A+" "+G+" "+B);
+	}
+	
+	
+	
+	//A method with return value and no parameter
+	String Regisetered() {
+		return "Niyaz";
+	}
+	
+	
+	String name;
+	String color;//data member
+	
+}
+
+
+//main class
+public class Car {
+
+	public static void main(String[] args) {
+		
+		//created object of features class using new keyword to create instance for different objects.
+		CarFeatures c=new CarFeatures();
+		
+		
+		//calling methods using object
+		c.throtle();
+		c.maxspeed(200);
+		
+		c.name="Audi";c.color="black";
+		System.out.println(c.name+" "+c.color);//calling data members using object 
+		
+		c.features("Accelerator", "Gear", "Break");
+	}
+
+}

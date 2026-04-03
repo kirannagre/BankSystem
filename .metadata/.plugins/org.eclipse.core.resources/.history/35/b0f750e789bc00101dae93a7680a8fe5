@@ -1,0 +1,25 @@
+package Javaclass;
+//import java.util.*;
+
+public class Practicecorejva {
+	public static void main(String[]args) {
+		
+		        // Predefined values
+		        double principal = 10000;   // Principal amount
+		        double rate = 5;            // Rate of Interest in %
+		        double time = 3;            // Time in years
+
+		        // Calculate Simple Interest
+		        double simpleInterest = (principal * rate * time) / 100;
+
+		        // Calculate Compound Interest
+		        double compoundInterest = principal * Math.pow((1 + rate / 100), time) - principal;
+
+		        // Print results
+		        System.out.println("Principal = " + principal);
+		        System.out.println("Rate of Interest = " + rate + "%");
+		        System.out.println("Time = " + time + " years");
+		        System.out.println("Simple Interest = " + simpleInterest);
+		        System.out.println("Compound Interest = " + compoundInterest);
+		    }
+		}

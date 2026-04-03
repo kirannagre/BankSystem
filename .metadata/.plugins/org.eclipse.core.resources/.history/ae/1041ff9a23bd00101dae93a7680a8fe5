@@ -1,0 +1,15 @@
+package Javaclass;
+
+
+	import java.util.Scanner;
+	import java.util.Arrays;
+
+	public class Practicecorejva{
+
+		public static void main(String[]args) {
+			Scanner n=new Scanner(System.in);
+			
+			System.out.println("enter the size of array");
+			int[] sc=new nextInt[n];
+		}
+		   

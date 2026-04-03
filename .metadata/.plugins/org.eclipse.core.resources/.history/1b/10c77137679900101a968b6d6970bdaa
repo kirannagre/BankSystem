@@ -1,0 +1,17 @@
+package Collection_Framework;
+
+import java.util.LinkedHashSet;
+
+public class LinkedHashSetEx {
+public static void main(String[] args) {
+	LinkedHashSetEx<Object> link=new LinkedHashSetEx<Object>();
+	
+	link
+	
+	
+	
+	
+	
+	
+}
+}

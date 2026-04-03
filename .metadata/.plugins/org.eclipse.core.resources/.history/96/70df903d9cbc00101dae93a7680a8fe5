@@ -1,0 +1,24 @@
+package Javaclass;
+import java.util.Scanner;
+
+public class Practicecorejva{
+	public static void main(String[]args) {
+		
+		
+		        Scanner sc = new Scanner(System.in);
+		        System.out.print("Enter a number: ");
+		        int marks = sc.nextInt();
+		        
+                 System.out.println("enter the (0-100):");
+                 
+                 if(marks>=90);
+                 System.out.println("grade: A");
+                 else if(marks>=70);
+                 
+                 }
+                 
+                 
+		        
+		    }
+		}
+     

@@ -1,0 +1,27 @@
+package Javaclass;
+
+
+class Fromgenerat{
+	 private String Fullname;
+	 private String 
+	
+	
+	
+}
+
+
+
+
+
+
+
+
+
+public class adharcard {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

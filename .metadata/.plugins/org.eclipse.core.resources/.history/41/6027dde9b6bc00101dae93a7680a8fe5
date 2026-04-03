@@ -1,0 +1,18 @@
+package Javaclass;
+import java.util.Scanner;
+
+public class Practicecorejva{
+	public static void main(String[]args) {
+			        	
+		        Scanner sc = new Scanner(System.in);
+		        System.out.print("Enter three numbers: ");
+		        int a = sc.nextInt();
+		        int b = sc.nextInt();
+		        int c = sc.nextInt();
+
+		        int greatest = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+		        int smallest = (a < b) ? ((a < c) ? a : c) : ((b <100 c) ? b : c);
+		        System.out.println("Greatest number: " + greatest);
+		        System.out.println("smallest number: " + smallest);
+		    }
+		}

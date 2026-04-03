@@ -1,0 +1,23 @@
+package Javaclass;
+import java.util.*;
+
+public class Practicecorejva {
+	public static void main(String[]args) {
+		Scanner scanner= new Scanner(System.in);
+        System.out.println("enter the princple :");
+              double p= scanner.nextDouble();
+		
+		System.out.println("reate of  Interst :");
+		double r= scanner.nextDouble();
+		
+		System.out.println("time of year ");
+		 double t =scanner.nextDouble();
+		 
+		double simpleinterest= (p* r * t)/100;
+		double compaundInterest = (p * r * t) ;
+		scanner.close();
+	}
+	}
+
+ 
+		
